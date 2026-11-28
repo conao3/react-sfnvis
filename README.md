@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="react-sfnvis: A React web app with React Router, ready to deploy on Vercel" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="react-sfnvis: A React Router starter project for Vercel, with only the default page so far" width="880"></p>
 
-<p align="center"><strong>A React web app with React Router, ready to deploy on Vercel</strong></p>
+<p align="center"><strong>A React Router starter project for Vercel, with only the default page so far</strong></p>
 
 <p align="center"><a href="https://github.com/conao3/react-sfnvis/stargazers"><img src="https://img.shields.io/github/stars/conao3/react-sfnvis?style=flat" alt="GitHub stars"></a></p>
 
