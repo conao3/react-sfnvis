@@ -14,7 +14,7 @@ A React web application built with [React Router](https://reactrouter.com) frame
 
 ### Prerequisites
 
-- Node.js 20 or higher
+- Node.js 24 or higher
 - pnpm
 
 ### Installation
@@ -31,7 +31,7 @@ Start the development server:
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
+Open [http://localhost:5173](http://localhost:5173) in your browser to view the application.
 
 ### Production Build
 
@@ -45,7 +45,7 @@ This project is configured for zero-configuration deployment on Vercel.
 
 ### Deploy with Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/vercel/tree/main/examples/remix&template=remix)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/vercel/tree/main/examples/react-router&template=react-router)
 
 ### Deploy via CLI
 
